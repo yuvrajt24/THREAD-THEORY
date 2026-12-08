@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THREAD THEORY | Unisex Fashion</title>
+  <meta name="description" content="Discover contemporary unisex fashion at Thread Theory. Shop everyday essentials, streetwear and more.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo">THREAD THEORY<span>.</span></a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a href="#shop" class="bag">SHOP NOW ↗</a>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="eyebrow">THE NEW WAY TO DRESS</p>
+      <h1>Fashion<br>Without<br><em>Boundaries.</em></h1>
+      <p class="hero-description">Discover everyday essentials and timeless styles designed for everyone.</p>
+      <a href="#shop" class="primary-button">EXPLORE COLLECTION ↗</a>
+      <p class="hero-note">NEW SEASON · NEW ENERGY · YOUR STYLE</p>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1000" alt="Contemporary fashion collection">
+      <span class="image-caption">STYLE IS PERSONAL.</span>
+    </div>
+  </section>
+
+  <section class="intro">
+    <p>DESIGNED FOR EVERYDAY LIFE</p>
+    <h2>Less ordinary. <em>More you.</em></h2>
+    <p>Clothing that combines comfort, confidence and contemporary design.</p>
+  </section>
+
+  <section class="categories" id="shop">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">FIND YOUR LOOK</p>
+        <h2>Shop by <em>Category</em></h2>
+      </div>
+      <p>Explore our latest collections</p>
+    </div>
+
+    <div class="category-grid">
+      <a class="category-card" href="#products">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=700" alt="T-shirts and shirts">
+        <span>T-SHIRTS & SHIRTS ↗</span>
+      </a>
+      <a class="category-card" href="#products">
+        <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=700" alt="Hoodies and sweatshirts">
+        <span>HOODIES & SWEATSHIRTS ↗</span>
+      </a>
+      <a class="category-card" href="#products">
+        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=700" alt="Fashion accessories">
+        <span>ACCESSORIES ↗</span>
+      </a>
+      <a class="category-card" href="#products">
+        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=700" alt="Jackets and outerwear">
+        <span>JACKETS & OUTERWEAR ↗</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="products" id="products">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">CURATED FOR YOU</p>
+        <h2>Featured <em>Pieces</em></h2>
+      </div>
+      <p>Everyday favourites, reimagined.</p>
+    </div>
+    <div class="product-grid">
+      <article class="product-card">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=700" alt="Essential cotton t-shirt">
+        <h3>Essential Cotton Tee</h3>
+        <p>₹799</p>
+        <button onclick="addToBag('Essential Cotton Tee')">ADD TO BAG +</button>
+      </article>
+      <article class="product-card">
+        <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=700" alt="Classic oversized hoodie">
+        <h3>Classic Oversized Hoodie</h3>
+        <p>₹1,499</p>
+        <button onclick="addToBag('Classic Oversized Hoodie')">ADD TO BAG +</button>
+      </article>
+      <article class="product-card">
+        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=700" alt="Everyday fashion jacket">
+        <h3>Everyday Jacket</h3>
+        <p>₹1,999</p>
+        <button onclick="addToBag('Everyday Jacket')">ADD TO BAG +</button>
+      </article>
+      <article class="product-card">
+        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=700" alt="Everyday utility bag">
+        <h3>Everyday Utility Bag</h3>
+        <p>₹599</p>
+        <button onclick="addToBag('Everyday Utility Bag')">ADD TO BAG +</button>
+      </article>
+    </div>
+    <p class="disclaimer">Concept products and illustrative prices for this student project.</p>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1000" alt="Modern clothing store">
+    </div>
+    <div class="about-content">
+      <p class="eyebrow">OUR STORY</p>
+      <h2>Style has<br>no <em>rules.</em></h2>
+      <p>THREAD THEORY is a proposed contemporary fashion label built around self-expression, comfort and individuality. We believe great style is not about following trends. It is about making them your own.</p>
+      <a href="#contact" class="text-link">GET TO KNOW US ↗</a>
+    </div>
+  </section>
+
+  <section class="newsletter">
+    <p class="eyebrow">STAY IN THE LOOP</p>
+    <h2>A little more <em>style.</em></h2>
+    <p>Get in touch to learn about new collections and upcoming launches.</p>
+    <a class="primary-button" href="#contact">CONNECT WITH US ↗</a>
+  </section>
+
+  <section class="contact" id="contact">
+    <p class="eyebrow">LET'S CONNECT</p>
+    <h2>We'd love to <em>hear from you.</em></h2>
+    <p>Have a question about our collections? Get in touch with us.</p>
+    <a class="primary-button" href="mailto:hello@threadtheory.example">EMAIL THREAD THEORY ↗</a>
+  </section>
+</main>
+
+<footer>
+  <a href="#" class="logo">THREAD THEORY<span>.</span></a>
+  <p>FASHION WITHOUT BOUNDARIES.</p>
+  <p>© 2026 THREAD THEORY · STUDENT PROJECT CONCEPT</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
